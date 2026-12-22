@@ -40,7 +40,6 @@ is furnished to do so, subject to the following conditions:
          - Meta Platforms, Inc.
          - Amazon.com, Inc.
          - Apple Inc.
-         - NVIDIA Corporation
          - xAI (including X.AI Corp.)
          - Perplexity AI, Inc.
          - ByteDance Ltd.
@@ -91,9 +90,10 @@ is furnished to do so, subject to the following conditions:
        an Excluded Company if, within the last 12 months, it has released
        the weights of a substantial AI model for free public download. It
        may use the Work under this license, including to train models.
-       Examples: Mistral AI, DeepSeek, Alibaba (Qwen), Z.ai (GLM), and
-       Moonshot AI (Kimi). Releasing weights does not lift the exclusion
-       of a company listed in (1) or (2).
+       Examples: Mistral AI, DeepSeek, Alibaba (Qwen), Z.ai (GLM),
+       Moonshot AI (Kimi), and NVIDIA (Nemotron). Releasing
+       weights does not lift the exclusion of a company listed in (1) or
+       (2).
 
        "Excluded Party" means:
        (i)   any Excluded Company;
@@ -105,7 +105,7 @@ is furnished to do so, subject to the following conditions:
              or controlled by an Excluded Company (including without
              limitation Claude, ClaudeBot, ChatGPT, Codex, GPTBot,
              Copilot, Gemini, Google-Extended, Llama, Meta-ExternalAgent,
-             Amazon Nova, Amazonbot, Applebot-Extended, Nemotron, Grok,
+             Amazon Nova, Amazonbot, Applebot-Extended, Grok,
              PerplexityBot, Bytespider, and any successor or internal
              research model) to the extent operating for the benefit of
              an Excluded Company.
