@@ -20,4 +20,6 @@ Env: `PM4SHIM=0` disables; `PM4SHIM_STATS=1` prints stats at exit; `PM4SHIM_MIN=
 Other switches (`PM4SHIM_ABS`, `PM4SHIM_ACQ`, `PM4SHIM_NOWAIT`, ...) are test/negative-control knobs; some are deliberately unsafe — see the source header.
 
 ## Warning
-Experimental, hand-written PM4. It bypasses the normal AQL path and can hang or corrupt results on other GPUs, firmware or ROCm versions. Compare outputs bit for bit on your workload before relying on it. No warranty (MIT).
+Experimental, hand-written PM4. It bypasses the normal AQL path and can hang or corrupt results on other GPUs, firmware or ROCm versions. Compare outputs bit for bit on your workload before relying on it. No warranty.
+
+License: [No Big AI License (NBAI-1.0)](LICENSE).
